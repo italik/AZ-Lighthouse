@@ -62,12 +62,17 @@
    },
    {
     "principalId": "2ef1ef87-4c7d-456c-ac02-fbe10f8852c8",
-    "roleDefinitionId": "a795c7a0-d4a2-40c1-ae25-d81f01202912",
+    "roleDefinitionId": "5e467623-bb1f-42f4-a55d-6e525e11384b",
     "principalIdDisplayName": "Azure Lighthouse - 1st Line Support"
    },
    {
     "principalId": "2ef1ef87-4c7d-456c-ac02-fbe10f8852c8",
     "roleDefinitionId": "acdd72a7-3385-48ef-bd42-f606fba81ae7",
+    "principalIdDisplayName": "Azure Lighthouse - 1st Line Support"
+   },
+   {
+    "principalId": "2ef1ef87-4c7d-456c-ac02-fbe10f8852c8",
+    "roleDefinitionId": "9980e02c-c2be-4d73-94e8-173b1dc7cf3c",
     "principalIdDisplayName": "Azure Lighthouse - 1st Line Support"
    }
   ]
