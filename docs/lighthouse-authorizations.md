@@ -35,11 +35,11 @@ Both support principals are in the managing tenant specified by the template, `a
 
 ### Azure Lighthouse - 1st Line Support
 
-**Principal ID:** `2ef1ef87-4c7d-456c-ac02-fbe10f8852c8`. This principal can inspect resources, monitor backups and manage virtual machines across the delegated subscription. [1st Line authorizations](../template.json#L63)
+**Principal ID:** `2ef1ef87-4c7d-456c-ac02-fbe10f8852c8`. This principal can inspect resources, manage backups and restores, and manage virtual machines across the delegated subscription. [1st Line authorizations](../template.json#L63)
 
 | Azure role | Role definition ID | What this entry permits |
 | --- | --- | --- |
-| Backup Reader | `a795c7a0-d4a2-40c1-ae25-d81f01202912` | Views backup jobs, policies and recovery points. The role also covers Recovery Services vault monitoring configuration (`monitoringConfigurations/*`) and resolving monitoring alerts (`monitoringAlerts/write`). [Role definition and action list](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/storage#backup-reader) |
+| Backup Contributor | `5e467623-bb1f-42f4-a55d-6e525e11384b` | Configures backups, manages policies and protected items, and runs backup and restore operations. [Role definition](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/storage#backup-contributor) |
 | Reader | `acdd72a7-3385-48ef-bd42-f606fba81ae7` | Reads resource configuration and other management information across the subscription, including resources outside Azure Backup. [Role definition](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/general#reader) |
 | Virtual Machine Contributor | `9980e02c-c2be-4d73-94e8-173b1dc7cf3c` | Creates, manages and deletes virtual machines, scale sets and managed disks. The role also permits managing network interfaces and retrieving storage account keys within the delegated subscription. [Role definition](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/compute#virtual-machine-contributor) |
 
